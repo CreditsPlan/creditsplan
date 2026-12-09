@@ -6,38 +6,34 @@ CreditsPlan 的 Windows / Mac 桌面客户端：查看受支持工具（包括 C
 
 当前公开安装包为连接 **[creditsplan.ai](https://creditsplan.ai/)** 的国际版，使用国际服务的账户、会话和 Credits。中文界面不会改变其连接的服务。
 
-[国内智能选型](https://ai.creditsplan.cn/) 是独立服务，账户、会话和 Credits 不与国际服务自动互通。国内中文桌面版已在 [Gitee 发布仓库](https://gitee.com/CreditsPlan/creditsplan/releases) 提供（0.1.19），连接 `ai.creditsplan.cn`，使用国内账户与 Credits。
+[国内智能选型](https://ai.creditsplan.cn/) 是独立服务，账户、会话和 Credits 不与国际服务自动互通。国内中文桌面版连接 `ai.creditsplan.cn`，在 [Gitee 发布仓库](https://gitee.com/CreditsPlan/creditsplan/releases) 单独发布，使用国内账户与 Credits。
 
 ## 下载
 
-**[官网下载中心](https://creditsplan.ai/download/)** · 以下版本已对照公开 GitHub Releases 核对（2026-12-09），按平台分别选择。
+**[官网下载中心](https://creditsplan.ai/download/)** 始终提供最新已核验版本；[全部版本与发行说明](https://github.com/CreditsPlan/creditsplan/releases) 可按平台选择历史版本。
 
-| 平台 | 版本 | 下载 | 文件大小 | 发布日期（UTC） |
-| --- | --- | --- | --- | --- |
-| Windows x64 | 0.1.17 | [EXE 安装包](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.17/CreditsPlan-Assistant-windows-x64-setup.exe) | 10,708,788 字节 | 2026-10-30 |
-| Mac · Apple Silicon（M 系列） | 0.1.22 | [arm64 DMG](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.22/CreditsPlan-Assistant-macos-arm64.dmg) | 15,915,007 字节 | 2026-11-27 |
+支持平台：
 
-[查看全部版本和更新说明](https://github.com/CreditsPlan/creditsplan/releases)
+- Windows x64（Windows 10 或更高版本）
+- Mac · Apple Silicon（M 系列，macOS 11.0 或更高版本，不支持 Intel Mac）
 
-Windows 下载 `.exe` 安装包；Mac M 系列芯片下载 Apple Silicon 的 `.dmg`。GitHub 自动提供的 `Source code` 压缩包只包含本公开仓库的说明文件，不是安装程序，也不包含应用业务源码。
+最新版本号、安装包、文件大小、发布日期、SHA-256 校验清单与第三方许可以下载中心和对应发行版为准。GitHub 自动提供的 `Source code` 压缩包只包含本公开仓库的说明文件，不是安装程序，也不包含应用业务源码。
 
 ## Mac 安装与更新
 
 1. 在苹果菜单“关于本机”查看芯片：仅支持 Apple Silicon（M 系列），**不支持 Intel Mac**，要求 macOS 11.0 或更高版本。
-2. 下载 DMG，核对 [Mac SHA-256 校验清单](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.22/SHA256SUMS.txt)，将“CreditsPlan 助手”拖入 Applications（应用程序），再从应用程序打开。
+2. 从下载中心或发行版下载 DMG，核对该发行版提供的 SHA-256 校验清单，将“CreditsPlan 助手”拖入 Applications（应用程序），再从应用程序打开。
 3. App 与 DMG 已使用 Developer ID 正式签名并通过 Apple 公证。首次启动可能出现正常的“从互联网下载的应用”确认，核对来源后点击“打开”。若签名验证失败，请停止安装并反馈错误，不要关闭系统安全保护。
 
-**旧版 Mac 客户端需手动安装 0.1.22 一次，以启用后续应用内更新。** 之后可在应用内检查并确认更新，等待完整更新包下载、签名校验和安装，再按提示重启。
-
-安装方法和本次发布验收记录见 [0.1.22 发行说明](https://github.com/CreditsPlan/creditsplan/releases/tag/assistant-v0.1.22)；平台构建信息见 [Mac 发布清单](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.22/release-manifest-macos-arm64.json)。
+**旧版 Mac 客户端需先手动安装一次最新版，以启用后续应用内更新。** 之后可在应用内检查并确认更新，等待完整更新包下载、签名校验和安装，再按提示重启。安装方法、签名与本次发布验收记录见对应发行说明。
 
 ## Windows 安装与更新
 
-Windows 安装包未做代码签名，可能显示“未知发布者”或 SmartScreen 提示，部分设备的安全策略可能阻止安装。下载后请核对 [Windows SHA-256 校验清单](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.17/SHA256SUMS.txt)。
+Windows 安装包未做代码签名，可能显示“未知发布者”或 SmartScreen 提示，部分设备的安全策略可能阻止安装。下载后请核对该发行版提供的 SHA-256 校验清单。
 
 首次安装可能需要联网安装 Microsoft WebView2。登录、在线智能选型和云同步功能需要联网。
 
-Windows 当前采用手动更新：新版本发布后，从公开发行页下载新的安装包。版本与构建信息见 [0.1.17 发行说明](https://github.com/CreditsPlan/creditsplan/releases/tag/assistant-v0.1.17) 和 [Windows 发布清单](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.17/release-manifest.json)。
+Windows 当前采用手动更新：新版本发布后，从下载中心或公开发行页下载新的安装包。版本、构建与签名信息见对应发行说明与发布清单。
 
 ## 启动器支持范围
 
@@ -56,7 +52,6 @@ Windows 当前自动发现 Cursor，其他受支持桌面工具需要手动添�
 - 国际服务：[creditsplan.ai](https://creditsplan.ai/)
 - 国内网页版：[ai.creditsplan.cn](https://ai.creditsplan.cn/)
 - 国际服务反馈：[官网反馈入口](https://creditsplan.ai/feedback/)
-- Windows：[第三方许可证](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.17/THIRD_PARTY_LICENSES.txt) · [第三方声明](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.17/THIRD_PARTY_NOTICES.md)
-- Mac：[第三方许可证](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.22/THIRD_PARTY_LICENSES.txt) · [第三方声明](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.22/THIRD_PARTY_NOTICES.md)
+- 第三方许可证与声明：按实际下载的平台和版本，见对应发行版提供的 `THIRD_PARTY_LICENSES.txt` 与 `THIRD_PARTY_NOTICES.md`。
 
 本仓库用于公开分发安装包和说明，应用源码由独立私有仓库维护。许可与第三方声明请按实际下载的平台和版本核对。
