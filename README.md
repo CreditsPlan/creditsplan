@@ -78,26 +78,26 @@ When contacting us, include the partnership type, brand, product, applicable mar
 
 ## CreditsPlan 助手 / CreditsPlan Assistant
 
-查看受支持工具（包括 Codex、Claude Code）的本机用量统计，并使用 CreditsPlan 在线功能；云同步需要主动开启。当前桌面助手连接国际服务 `creditsplan.ai`，使用国际账户与 Credits。国内服务的桌面版暂未发布，请使用 [国内网页版](https://ai.creditsplan.cn/)。
+查看受支持工具（包括 Codex、Claude Code）的本机用量统计，并使用 CreditsPlan 在线功能；云同步需要主动开启。当前桌面助手连接国际服务 `creditsplan.ai`，使用国际账户与 Credits。国内服务的桌面版已在 [Gitee 发布仓库](https://gitee.com/CreditsPlan/creditsplan/releases) 提供（0.1.19），连接 `ai.creditsplan.cn`，使用国内账户与 Credits。
 
-Track local usage from supported tools, including Codex and Claude Code, and access CreditsPlan online features. Cloud usage sync is opt-in. The released desktop app uses international accounts and Credits at `creditsplan.ai`. A desktop app for the mainland China service is not available yet; use the [mainland China web advisor](https://ai.creditsplan.cn/).
+Track local usage from supported tools, including Codex and Claude Code, and access CreditsPlan online features. Cloud usage sync is opt-in. The released desktop app uses international accounts and Credits at `creditsplan.ai`. A desktop app for the mainland China service is published on [Gitee](https://gitee.com/CreditsPlan/creditsplan/releases) (0.1.19), connecting to `ai.creditsplan.cn` with mainland accounts and Credits.
 
-**[下载中心 / Download center](https://creditsplan.ai/download/)** · 发布记录核对 / Releases checked: 2026-11-06
+**[下载中心 / Download center](https://creditsplan.ai/download/)** · 发布记录核对 / Releases checked: 2026-12-09
 
 | 系统 / Platform | 版本 / Version | 下载 / Download |
 | --- | --- | --- |
 | Windows x64 | 0.1.17 | [Windows 安装包 / Windows installer](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.17/CreditsPlan-Assistant-windows-x64-setup.exe) |
-| Mac · Apple Silicon（M 系列 / M series） | 0.1.18 | [Apple Silicon DMG](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.18/CreditsPlan-Assistant-macos-arm64.dmg) |
+| Mac · Apple Silicon（M 系列 / M series） | 0.1.22 | [Apple Silicon DMG](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.22/CreditsPlan-Assistant-macos-arm64.dmg) |
 
 Windows 安装包未做代码签名，可能显示“未知发布者”或 SmartScreen 提示。Windows 采用手动下载更新。
 
 The Windows installer is currently unsigned. Windows may show an Unknown Publisher or SmartScreen warning. Windows updates are downloaded manually.
 
-Mac 仅支持 Apple Silicon（M 系列），不支持 Intel Mac，要求 macOS 11.0 或更高版本。App 与 DMG 已使用 Developer ID 正式签名并通过 Apple 公证。打开 DMG 后将“CreditsPlan 助手”拖入 Applications；首次启动若出现正常的互联网下载确认，核对来源后点击“打开”。旧版 Mac 客户端需手动安装 0.1.18 一次，以启用后续应用内更新；之后由用户确认下载，经签名校验和安装后按提示重启。
+Mac 仅支持 Apple Silicon（M 系列），不支持 Intel Mac，要求 macOS 11.0 或更高版本。App 与 DMG 已使用 Developer ID 正式签名并通过 Apple 公证。打开 DMG 后将“CreditsPlan 助手”拖入 Applications；首次启动若出现正常的互联网下载确认，核对来源后点击“打开”。旧版 Mac 客户端需手动安装 0.1.22 一次，以启用后续应用内更新；之后由用户确认下载，经签名校验和安装后按提示重启。
 
-Mac supports Apple Silicon only and requires macOS 11.0 or later; Intel Macs are unsupported. Both the app and DMG are Developer ID signed and Apple notarized. Drag the app to Applications and choose Open if macOS asks for normal first-open confirmation. Older Mac clients need one manual installation of 0.1.18 to enable future in-app updates. Subsequent updates require user confirmation, signature verification, installation and a restart when prompted.
+Mac supports Apple Silicon only and requires macOS 11.0 or later; Intel Macs are unsupported. Both the app and DMG are Developer ID signed and Apple notarized. Drag the app to Applications and choose Open if macOS asks for normal first-open confirmation. Older Mac clients need one manual installation of 0.1.22 to enable future in-app updates. Subsequent updates require user confirmation, signature verification, installation and a restart when prompted.
 
-[Mac 安装与更新说明 / Mac installation and updates](https://github.com/CreditsPlan/creditsplan/releases/tag/assistant-v0.1.18) · [Windows SHA-256](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.17/SHA256SUMS.txt) · [Mac SHA-256](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.18/SHA256SUMS.txt)
+[Mac 安装与更新说明 / Mac installation and updates](https://github.com/CreditsPlan/creditsplan/releases/tag/assistant-v0.1.22) · [Windows SHA-256](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.17/SHA256SUMS.txt) · [Mac SHA-256](https://github.com/CreditsPlan/creditsplan/releases/download/assistant-v0.1.22/SHA256SUMS.txt)
 
 [安装与隐私说明 / Installation and privacy](ASSISTANT.md) · [全部版本 / All releases](https://github.com/CreditsPlan/creditsplan/releases)
 
